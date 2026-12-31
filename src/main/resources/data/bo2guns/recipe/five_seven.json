@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    " XI"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "X": {
+      "item": "minecraft:stone_button"
+    }
+  },
+  "result": {
+    "id": "bo2guns:five_seven",
+    "count": 1
+  }
+}
